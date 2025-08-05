@@ -11,7 +11,7 @@
 
 - Une fois le menu ouvert cliquez sur "Crée une sauvegarde", après sa vous devrez rentrée l'id du terrain de votre mapping.
 
-<img width="390" height="451" alt="image" src="https://github.com/user-attachments/assets/ae0e008e-d4f1-4d89-8b08-3c9b6419c5e9" />
+<img width="376" height="444" alt="image" src="https://github.com/user-attachments/assets/b6cd2929-da52-4354-b09c-21d569cc44d2" />
 
 - Si vous êtes sur le terrain vous pouvez cliquez sur le boutton "Actuel" sinon vous devrez inscrire le numéro du terrain (8 Pour mon exemple).
 - Si vous voulez sauvegarde la Map complète vous devrez inscrire 0.
